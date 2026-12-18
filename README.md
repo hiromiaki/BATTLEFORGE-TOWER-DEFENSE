@@ -10,7 +10,6 @@ Strategically manage your resources, upgrade your abilities, and build your defe
 
 🔗 [PLAY NOW – itch.io] https://piapaula.itch.io/battleforge-tower-defense
 
-*The game will be available to play on itch.io soon.*
 
 ## ✨ Features
 
